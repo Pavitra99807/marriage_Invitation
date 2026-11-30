@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaitra & Ram — Wedding Invitation</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts matching the editorial wedding reference -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        script: ['"Alex Brush"', 'cursive'],
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    },
+                    colors: {
+                        blush: {
+                            50: '#FFF8F6',
+                            100: '#FCECE8',
+                            200: '#F4C7BE',
+                            300: '#D97B72',
+                            400: '#B22234',
+                            500: '#8B1525',
+                        },
+                        gold: {
+                            400: '#D4AF37',
+                            500: '#B8860B',
+                        },
+                        charcoal: {
+                            700: '#4E2A2E',
+                            800: '#36161A',
+                            900: '#220B0E',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Scrollbar & Utility Classes */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Watercolor Brush-Stroke Mask for Hero Couple Image */
+        .watercolor-hero-mask {
+            -webkit-mask-image: url(#watercolor-wide-mask);
+            mask-image: url(#watercolor-wide-mask);
+            -webkit-mask-size: 100% 100%;
+            mask-size: 100% 100%;
+            -webkit-mask-repeat: no-repeat;
+            mask-repeat: no-repeat;
+        }
+
+        /* Watercolor Brush-Stroke Mask for Circular Bride & Groom Portraits */
+        .watercolor-circle-mask {
+            -webkit-mask-image: url(#watercolor-round-mask);
+            mask-image: url(#watercolor-round-mask);
+            -webkit-mask-size: 100% 100%;
+            mask-size: 100% 100%;
+            -webkit-mask-repeat: no-repeat;
+            mask-repeat: no-repeat;
+        }
+
+        /* Soft Crimson-Gold Watercolor Splash Behind Love Story Circles */
+        .story-splash-bg {
+            background-image: radial-gradient(circle at 48% 52%, rgba(178, 34, 52, 0.22) 0%, rgba(212, 175, 55, 0.16) 48%, transparent 72%);
+        }
+
+        /* Subtle Editorial Fade-in Animation */
+        .fade-slide {
+            transition: opacity 0.7s ease-in-out, transform 0.7s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-blush-50/40 text-charcoal-800 font-sans antialiased overflow-x-hidden selection:bg-blush-200 selection:text-charcoal-900">
+    <svg width="0" height="0" class="absolute pointer-events-none">
+        <defs>
+            <!-- Wide Brush-Stroke Mask for Hero Couple Banner -->
+            <mask id="watercolor-wide-mask" maskUnits="objectBoundingBox" maskContentUnits="objectBoundingBox">
+                <rect width="1" height="1" fill="black"/>
+                <path fill="white" d="
+                    M0.08,0.16 Q0.15,0.09 0.25,0.11 T0.45,0.07 T0.68,0.09 T0.88,0.14
+                    Q0.94,0.22 0.92,0.35 T0.95,0.55 T0.91,0.75 Q0.87,0.88 0.76,0.89
+                    T0.55,0.93 T0.32,0.90 T0.12,0.86 Q0.05,0.76 0.07,0.58
+                    T0.04,0.36 Q0.05,0.22 0.08,0.16 Z
+                "/>
+                <!-- Organic Paint Splatters around border -->
+                <circle cx="0.06" cy="0.24" r="0.015" fill="white"/>
+                <circle cx="0.09" cy="0.12" r="0.018" fill="white"/>
+                <circle cx="0.18" cy="0.08" r="0.012" fill="white"/>
+                <circle cx="0.82" cy="0.08" r="0.014" fill="white"/>
+                <circle cx="0.93" cy="0.28" r="0.016" fill="white"/>
+                <circle cx="0.94" cy="0.65" r="0.014" fill="white"/>
+                <circle cx="0.85" cy="0.91" r="0.015" fill="white"/>
+                <circle cx="0.62" cy="0.95" r="0.012" fill="white"/>
+                <circle cx="0.22" cy="0.93" r="0.016" fill="white"/>
+                <circle cx="0.05" cy="0.68" r="0.013" fill="white"/>
+                <ellipse cx="0.50" cy="0.06" rx="0.12" ry="0.03" fill="white"/>
+                <ellipse cx="0.48" cy="0.93" rx="0.14" ry="0.03" fill="white"/>
+                <ellipse cx="0.06" cy="0.48" rx="0.03" ry="0.14" fill="white"/>
+                <ellipse cx="0.94" cy="0.48" rx="0.03" ry="0.14" fill="white"/>
+            </mask>
+
+            <!-- Round Brush-Stroke Mask for Bride & Groom Individual Portraits -->
+            <mask id="watercolor-round-mask" maskUnits="objectBoundingBox" maskContentUnits="objectBoundingBox">
+                <rect width="1" height="1" fill="black"/>
+                <path fill="white" d="
+                    M0.50,0.06 C0.68,0.05 0.85,0.16 0.91,0.34
+                    C0.96,0.50 0.93,0.70 0.81,0.83
+                    C0.68,0.95 0.48,0.96 0.31,0.91
+                    C0.14,0.85 0.05,0.68 0.06,0.49
+                    C0.07,0.30 0.18,0.14 0.35,0.08
+                    C0.40,0.06 0.45,0.06 0.50,0.06 Z
+                "/>
+                <!-- Irregular Ink/Brush Edge Touches -->
+                <circle cx="0.22" cy="0.11" r="0.025" fill="white"/>
+                <circle cx="0.78" cy="0.13" r="0.022" fill="white"/>
+                <circle cx="0.92" cy="0.45" r="0.024" fill="white"/>
+                <circle cx="0.86" cy="0.76" r="0.026" fill="white"/>
+                <circle cx="0.52" cy="0.94" r="0.022" fill="white"/>
+                <circle cx="0.18" cy="0.82" r="0.025" fill="white"/>
+                <circle cx="0.06" cy="0.48" r="0.024" fill="white"/>
+                <circle cx="0.12" cy="0.24" r="0.020" fill="white"/>
+            </mask>
+        </defs>
+    </svg>
+
+    <!-- ===================================================================== -->
+    <!-- TOP MINIMAL EDITORIAL NAVIGATION BAR                                  -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-blush-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between">
+            <!-- Left Venue Pin / Edit Photo Trigger -->
+            <div class="flex items-center gap-3 text-blush-400">
+                <a href="#venue" aria-label="Venue Location" class="hover:text-blush-500 transition-colors">
+                    <i data-lucide="map-pin" class="w-4 h-4"></i>
+                </a>
+                <button onclick="openPhotoCustomizer()" title="Replace Demo Couple Photos with Your Own"
+                        class="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-widest text-charcoal-700 hover:text-blush-400 border border-blush-200 px-2.5 py-1 rounded-full transition-colors">
+                    <i data-lucide="image-plus" class="w-3.5 h-3.5 text-blush-400"></i>
+                    <span class="hidden sm:inline">Upload Photos</span>
+                </button>
+            </div>
+
+            <!-- Center Navigation Links + Monogram -->
+            <nav class="flex items-center gap-4 sm:gap-8 text-[11px] sm:text-xs font-medium tracking-[0.2em] uppercase text-charcoal-700">
+                <a href="#home" class="hover:text-blush-400 transition-colors">Invite</a>
+                <a href="#story" class="hover:text-blush-400 transition-colors">Journey</a>
+                <a href="#gallery" class="hidden md:inline-block hover:text-blush-400 transition-colors">Albums</a>
+
+                <!-- Center Monogram C & R with Floral Flourish -->
+                <a href="#home" class="flex items-center gap-2 px-2">
+                    <svg class="w-8 sm:w-12 h-4 text-gold-500 hidden sm:block" viewBox="0 0 60 20" fill="none" stroke="currentColor">
+                        <path d="M58 10 C42 10, 38 3, 28 6 C20 8, 18 16, 8 12 C4 10, 2 7, 5 5" stroke-width="1.2"/>
+                    </svg>
+                    <span class="font-script text-3xl sm:text-4xl text-blush-400 lowercase tracking-normal">
+                        C<span class="text-2xl sm:text-3xl mx-0.5 text-gold-500">&amp;</span>R
+                    </span>
+                    <svg class="w-8 sm:w-12 h-4 text-gold-500 hidden sm:block scale-x-[-1]" viewBox="0 0 60 20" fill="none" stroke="currentColor">
+                        <path d="M58 10 C42 10, 38 3, 28 6 C20 8, 18 16, 8 12 C4 10, 2 7, 5 5" stroke-width="1.2"/>
+                    </svg>
+                </a>
+
+                <a href="#venue" class="hover:text-blush-400 transition-colors">Rituals</a>
+                <a href="#rsvp" class="hover:text-blush-400 transition-colors">RSVP</a>
+            </nav>
+
+            <!-- Right Relatives Wishes Quick Jump -->
+            <div class="flex items-center">
+                <a href="#wishes" class="text-[11px] uppercase tracking-widest text-blush-400 hover:text-charcoal-900 font-semibold transition-colors">
+                    Blessings
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 1: HERO WATERCOLOR SOUTH INDIAN COUPLE SLIDER + COUNTDOWN     -->
+    <!-- ===================================================================== -->
+    <section id="home" class="pt-6 pb-20 px-4 sm:px-8 bg-gradient-to-b from-blush-50 to-white">
+        <div class="max-w-5xl mx-auto text-center">
+            <p class="text-[11px] uppercase tracking-[0.3em] text-blush-400 font-semibold mb-3">
+                || Sri Gavisiddheshwara Prasanna ||
+            </p>
+            
+            <!-- Watercolor Brush-Stroke Framed South Indian Couple Carousel -->
+            <div class="relative max-w-4xl mx-auto">
+                <div class="relative w-full aspect-[16/10] sm:aspect-[16/9] watercolor-hero-mask overflow-hidden bg-blush-100 shadow-sm">
+                    <img id="hero-couple-img"
+                         src="https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?auto=format&fit=crop&w=1400&q=85"
+                         onerror="this.src='https://placehold.co/1200x700/FCECE8/B22234?text=Chaitra+%26+Ram+Shubha+Vivaha'"
+                         alt="South Indian Bride and Groom Chaitra and Ram"
+                         class="w-full h-full object-cover object-center fade-slide">
+                </div>
+
+                <!-- Minimalist Horizontal Dash Indicators -->
+                <div class="flex items-center justify-center gap-2.5 mt-4">
+                    <button onclick="setHeroSlide(0)" class="hero-dot w-7 h-0.5 bg-blush-400 transition-all" aria-label="Slide 1"></button>
+                    <button onclick="setHeroSlide(1)" class="hero-dot w-7 h-0.5 bg-blush-200 hover:bg-blush-300 transition-all" aria-label="Slide 2"></button>
+                    <button onclick="setHeroSlide(2)" class="hero-dot w-7 h-0.5 bg-blush-200 hover:bg-blush-300 transition-all" aria-label="Slide 3"></button>
+                    <button onclick="setHeroSlide(3)" class="hero-dot w-7 h-0.5 bg-blush-200 hover:bg-blush-300 transition-all" aria-label="Slide 4"></button>
+                </div>
+            </div>
+
+            <!-- Couple Names with Floral Swirl Flourishes -->
+            <div class="mt-12 sm:mt-16">
+                <div class="flex items-center justify-center gap-3 sm:gap-6">
+                    <!-- Left Botanical Flourish -->
+                    <svg class="w-16 sm:w-28 h-10 text-gold-500/70" viewBox="0 0 120 40" fill="none" stroke="currentColor">
+                        <path d="M115 22 C85 22, 75 8, 50 14 C30 18, 22 30, 8 22 C2 18, 4 10, 12 10 C18 10, 20 17, 14 20" stroke-width="1.1"/>
+                        <path d="M72 13 C68 5, 58 5, 56 12" stroke-width="1"/>
+                        <path d="M45 16 C40 8, 30 9, 29 17" stroke-width="1"/>
+                        <circle cx="36" cy="28" r="1.4" fill="currentColor"/>
+                        <circle cx="26" cy="31" r="1.1" fill="currentColor"/>
+                    </svg>
+
+                    <h1 class="font-script text-5xl sm:text-7xl text-blush-500 font-normal tracking-wide">
+                        Chaitra &amp; Ram
+                    </h1>
+
+                    <!-- Right Botanical Flourish -->
+                    <svg class="w-16 sm:w-28 h-10 text-gold-500/70 scale-x-[-1]" viewBox="0 0 120 40" fill="none" stroke="currentColor">
+                        <path d="M115 22 C85 22, 75 8, 50 14 C30 18, 22 30, 8 22 C2 18, 4 10, 12 10 C18 10, 20 17, 14 20" stroke-width="1.1"/>
+                        <path d="M72 13 C68 5, 58 5, 56 12" stroke-width="1"/>
+                        <path d="M45 16 C40 8, 30 9, 29 17" stroke-width="1"/>
+                        <circle cx="36" cy="28" r="1.4" fill="currentColor"/>
+                        <circle cx="26" cy="31" r="1.1" fill="currentColor"/>
+                    </svg>
+                </div>
+
+                <p class="mt-3 text-sm sm:text-base text-charcoal-700 tracking-wide font-medium">
+                    Shubha Vivaha Mahotsava • Monday, December 14, 2026 • Koppal
+                </p>
+
+                <!-- Delicate Italic Countdown Timer -->
+                <div class="mt-10 max-w-md mx-auto grid grid-cols-4 gap-4 border-y border-blush-200 py-5">
+                    <div>
+                        <span id="cd-days" class="block font-serif italic text-3xl sm:text-4xl text-blush-400 font-semibold">14</span>
+                        <span class="block text-[11px] uppercase tracking-widest text-charcoal-700 mt-1">Days</span>
+                    </div>
+                    <div>
+                        <span id="cd-hours" class="block font-serif italic text-3xl sm:text-4xl text-blush-400 font-semibold">08</span>
+                        <span class="block text-[11px] uppercase tracking-widest text-charcoal-700 mt-1">Hours</span>
+                    </div>
+                    <div>
+                        <span id="cd-mins" class="block font-serif italic text-3xl sm:text-4xl text-blush-400 font-semibold">26</span>
+                        <span class="block text-[11px] uppercase tracking-widest text-charcoal-700 mt-1">Mins</span>
+                    </div>
+                    <div>
+                        <span id="cd-secs" class="block font-serif italic text-3xl sm:text-4xl text-blush-400 font-semibold">38</span>
+                        <span class="block text-[11px] uppercase tracking-widest text-charcoal-700 mt-1">Secs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 2: SOUTH INDIAN BRIDE & GROOM PORTRAITS                       -->
+    <!-- ===================================================================== -->
+    <section class="py-16 sm:py-24 px-4 sm:px-8 bg-white">
+        <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-11 items-center gap-10 md:gap-4 text-center">
+            
+            <!-- Bride Portrait (Chaitra - South Indian Bridal Silk & Temple Jewelry) -->
+            <div class="md:col-span-5 flex flex-col items-center">
+                <div class="w-56 h-56 sm:w-64 sm:h-64 watercolor-circle-mask overflow-hidden bg-blush-100">
+                    <img id="bride-portrait-img"
+                         src="https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?auto=format&fit=crop&w=700&q=85"
+                         onerror="this.src='https://placehold.co/500x500/FCECE8/B22234?text=Bride+Chaitra'"
+                         alt="South Indian Bride Chaitra"
+                         class="w-full h-full object-cover object-top">
+                </div>
+                <span class="mt-5 text-[10px] uppercase tracking-[0.25em] text-gold-500 font-semibold">The Bride</span>
+                <h2 class="font-script text-4xl sm:text-5xl text-blush-500 mt-1">Chi. Sou. Chaitra</h2>
+                <p class="text-xs sm:text-sm text-charcoal-700/80 mt-1.5 tracking-wide">
+                    Beloved Daughter of Smt. Sumangala &amp; Sri Raghavendra Deshpande
+                </p>
+                <span class="mt-3 text-blush-400">
+                    <i data-lucide="heart" class="w-3.5 h-3.5 fill-blush-400"></i>
+                </span>
+            </div>
+
+            <!-- Center Wavy Line with Floating Crimson Hearts -->
+            <div class="md:col-span-1 flex justify-center py-2">
+                <svg class="w-12 h-48 text-gold-500/60 hidden md:block" viewBox="0 0 50 220" fill="none">
+                    <path d="M25 5 C10 45, 40 75, 25 110 C10 145, 40 175, 25 215" stroke="currentColor" stroke-width="1.2"/>
+                    <path d="M13 78 C13 75, 9 75, 9 78 C9 81, 13 84, 13 84 C13 84, 17 81, 17 78 C17 75, 13 75, 13 78 Z" fill="#B22234"/>
+                    <path d="M36 130 C36 128, 33 128, 33 130 C33 132, 36 135, 36 135 C36 135, 39 132, 39 130 C39 128, 36 128, 36 130 Z" fill="#D4AF37"/>
+                    <path d="M18 175 C18 173.5, 16 173.5, 16 175 C16 176.5, 18 178.5, 18 178.5 C18 178.5, 20 176.5, 20 175 C20 173.5, 18 173.5, 18 175 Z" fill="#B22234"/>
+                </svg>
+            </div>
+
+            <!-- Groom Portrait (Ram - Traditional South Indian Silk Kurta & Panche) -->
+            <div class="md:col-span-5 flex flex-col items-center">
+                <div class="w-56 h-56 sm:w-64 sm:h-64 watercolor-circle-mask overflow-hidden bg-blush-100">
+                    <img id="groom-portrait-img"
+                         src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=85"
+                         onerror="this.src='https://placehold.co/500x500/FCECE8/B22234?text=Groom+Ram'"
+                         alt="South Indian Groom Ram"
+                         class="w-full h-full object-cover object-top">
+                </div>
+                <span class="mt-5 text-[10px] uppercase tracking-[0.25em] text-gold-500 font-semibold">The Groom</span>
+                <h2 class="font-script text-4xl sm:text-5xl text-blush-500 mt-1">Chi. Ram</h2>
+                <p class="text-xs sm:text-sm text-charcoal-700/80 mt-1.5 tracking-wide">
+                    Beloved Son of Smt. Padmavathi &amp; Sri Narasimha Kulkarni
+                </p>
+                <span class="mt-3 text-blush-400">
+                    <i data-lucide="heart" class="w-3.5 h-3.5 fill-blush-400"></i>
+                </span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 3: FULL-WIDTH FRAMED SOUTH INDIAN COUPLE PHOTO                -->
+    <!-- ===================================================================== -->
+    <section class="py-10 sm:py-16 px-4 sm:px-8 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-white p-3 sm:p-5 shadow-[0_12px_45px_rgba(178,34,52,0.10)] border border-blush-200">
+                <div class="w-full aspect-[16/10] overflow-hidden bg-blush-50">
+                    <img id="feature-couple-img"
+                         src="https://images.unsplash.com/photo-1630526720753-aa4e71acf67d?auto=format&fit=crop&w=1400&q=85"
+                         onerror="this.src='https://placehold.co/1200x750/FCECE8/B22234?text=South+Indian+Traditional+Couple'"
+                         alt="South Indian Wedding Couple in Traditional Silk Attire"
+                         class="w-full h-full object-cover object-center">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 4: TWO SOULS ONE DESTINY TIMELINE (FRESH SOUTH INDIAN TEXT)   -->
+    <!-- ===================================================================== -->
+    <section id="story" class="py-20 sm:py-28 px-4 sm:px-8 bg-blush-50/40">
+        <div class="max-w-4xl mx-auto">
+            
+            <!-- Section Header -->
+            <div class="text-center mb-20">
+                <p class="font-script text-3xl sm:text-4xl text-blush-400">Sacred Bond</p>
+                <h2 class="text-2xl sm:text-3xl font-normal tracking-[0.18em] uppercase text-charcoal-800 mt-1">
+                    Two Hearts, One Destiny
+                </h2>
+                <div class="w-24 h-[1.5px] bg-gold-500/60 mx-auto mt-5"></div>
+            </div>
+
+            <!-- Milestone 1: Image Left, Card Right -->
+            <div class="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-10 mb-24">
+                <div class="p-6 story-splash-bg rounded-full shrink-0">
+                    <div class="w-56 h-56 sm:w-64 sm:h-64 rounded-full border-[6px] border-white shadow-lg overflow-hidden">
+                        <img id="story-img-1"
+                             src="https://images.unsplash.com/photo-1621621667797-e06afc217fb0?auto=format&fit=crop&w=700&q=85"
+                             onerror="this.src='https://placehold.co/500x500/FCECE8/B22234?text=Auspicious+Beginning'"
+                             alt="Families Meeting"
+                             class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="w-full max-w-md border border-blush-200 p-2 bg-white shadow-sm">
+                    <div class="border border-gold-400/40 px-8 py-9 text-left">
+                        <h3 class="font-script text-3xl sm:text-4xl text-blush-500">An Auspicious Beginning</h3>
+                        <p class="text-xs font-semibold text-gold-500 tracking-wider uppercase mt-2">Ugadi • 2022</p>
+                        <p class="text-sm text-charcoal-700/85 mt-3 leading-relaxed">
+                            Brought together by elders’ blessings during festive celebrations in Karnataka, our first conversation felt effortless and familiar.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Milestone 2: Card Left, Image Right -->
+            <div class="flex flex-col-reverse md:flex-row items-center justify-center gap-8 md:gap-10 mb-24">
+                <div class="w-full max-w-md border border-blush-200 p-2 bg-white shadow-sm">
+                    <div class="border border-gold-400/40 px-8 py-9 text-left md:text-right">
+                        <h3 class="font-script text-3xl sm:text-4xl text-blush-500">Filter Coffee &amp; Dreams</h3>
+                        <p class="text-xs font-semibold text-gold-500 tracking-wider uppercase mt-2">Monsoon • 2023</p>
+                        <p class="text-sm text-charcoal-700/85 mt-3 leading-relaxed">
+                            Over steaming cups of filter kaapi and temple town walks, two distinct paths quietly blended into shared values and lifelong friendship.
+                        </p>
+                    </div>
+                </div>
+                <div class="p-6 story-splash-bg rounded-full shrink-0">
+                    <div class="w-56 h-56 sm:w-64 sm:h-64 rounded-full border-[6px] border-white shadow-lg overflow-hidden">
+                        <img id="story-img-2"
+                             src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=700&q=85"
+                             onerror="this.src='https://placehold.co/500x500/FCECE8/B22234?text=Traditional+Bond'"
+                             alt="South Indian Traditional Couple"
+                             class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Milestone 3: Image Left, Card Right -->
+            <div class="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-10">
+                <div class="p-6 story-splash-bg rounded-full shrink-0">
+                    <div class="w-56 h-56 sm:w-64 sm:h-64 rounded-full border-[6px] border-white shadow-lg overflow-hidden">
+                        <img id="story-img-3"
+                             src="https://images.unsplash.com/photo-1630526720753-aa4e71acf67d?auto=format&fit=crop&w=700&q=85"
+                             onerror="this.src='https://placehold.co/500x500/FCECE8/B22234?text=Nischayathartham'"
+                             alt="Nischayathartham Engagement"
+                             class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="w-full max-w-md border border-blush-200 p-2 bg-white shadow-sm">
+                    <div class="border border-gold-400/40 px-8 py-9 text-left">
+                        <h3 class="font-script text-3xl sm:text-4xl text-blush-500">Nischayathartham</h3>
+                        <p class="text-xs font-semibold text-gold-500 tracking-wider uppercase mt-2">Shravana • 2026</p>
+                        <p class="text-sm text-charcoal-700/85 mt-3 leading-relaxed">
+                            With traditional tambulam, silk sarees, and the joyous blessings of both families in Koppal, we sealed our promise for eternity.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 5: KINDLY CONFIRM - RSVP ON WHATSAPP                          -->
+    <!-- ===================================================================== -->
+    <section id="rsvp" class="py-20 px-4 sm:px-8 bg-white">
+        <div class="max-w-3xl mx-auto text-center">
+            <p class="font-script text-3xl sm:text-4xl text-blush-400">Your Presence Is Our Joy</p>
+            <h2 class="text-2xl sm:text-3xl font-normal tracking-[0.18em] uppercase text-charcoal-800 mt-1">
+                Confirm Via WhatsApp
+            </h2>
+            <div class="w-24 h-[1.5px] bg-gold-500/60 mx-auto mt-5 mb-12"></div>
+
+            <!-- Crimson-Accented Bordered Box -->
+            <div class="border border-blush-200 py-12 px-6 sm:px-14 bg-blush-50/40">
+                <p class="text-sm text-charcoal-700/85 max-w-md mx-auto leading-relaxed">
+                    Your blessings mean the world to our families. Kindly let us know your arrival plans in Koppal so we can welcome you with warm hospitality.
+                </p>
+                <a href="https://wa.me/?text=Namaskara!%20We%20are%20delighted%20to%20attend%20Chaitra%20%26%20Ram's%20Shubha%20Vivaha%20at%20Koppal%20on%20December%2014,%202026!"
+                   target="_blank" rel="noopener noreferrer"
+                   class="mt-8 inline-flex items-center gap-2.5 bg-blush-400 hover:bg-blush-500 text-white text-xs font-medium uppercase tracking-[0.2em] px-8 py-4 shadow-md transition-colors">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span>Send Blessings &amp; RSVP</span>
+                </a>
+            </div>
+
+            <!-- 4-Column Traditional South Indian Wedding Highlights Strip -->
+            <div class="mt-20 grid grid-cols-2 md:grid-cols-4 border border-blush-200 bg-blush-50/70">
+                <div class="py-8 px-4 border-b md:border-b-0 border-r border-blush-200 flex items-center justify-center">
+                    <span class="font-script text-2xl sm:text-3xl text-blush-500">Mangala Vadya</span>
+                </div>
+                <div class="py-8 px-4 border-b md:border-b-0 md:border-r border-blush-200 flex items-center justify-center">
+                    <span class="font-script text-2xl sm:text-3xl text-blush-500">Vivaha Bhojana</span>
+                </div>
+                <div class="py-8 px-4 border-r border-blush-200 flex items-center justify-center">
+                    <span class="font-script text-2xl sm:text-3xl text-blush-500">Arishina &amp; Kunkuma</span>
+                </div>
+                <div class="py-8 px-4 flex items-center justify-center">
+                    <span class="font-script text-2xl sm:text-3xl text-blush-500">Koppal Sambhrama</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 6: SOUTH INDIAN WEDDING - WHEN & WHERE CHECKERBOARD GRID      -->
+    <!-- ===================================================================== -->
+    <section id="venue" class="py-20 px-4 sm:px-8 bg-blush-50/30">
+        <div class="max-w-5xl mx-auto text-center">
+            <p class="font-script text-3xl sm:text-4xl text-blush-400">Auspicious Ceremonies</p>
+            <h2 class="text-2xl sm:text-3xl font-normal tracking-[0.18em] uppercase text-charcoal-800 mt-1">
+                Rituals &amp; Venue
+            </h2>
+            <div class="w-24 h-[1.5px] bg-gold-500/60 mx-auto mt-5 mb-14"></div>
+
+            <!-- 2-Row x 3-Column Checkerboard Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 border border-blush-200 bg-white shadow-sm">
+                
+                <!-- Cell 1 (Top-Left): Arishina (Haldi) Photo Card -->
+                <div class="p-4 border-b md:border-r border-blush-200 flex flex-col justify-center">
+                    <div class="relative aspect-[4/3] overflow-hidden bg-blush-50">
+                        <img src="https://images.unsplash.com/photo-1621621667797-e06afc217fb0?auto=format&fit=crop&w=800&q=85"
+                             onerror="this.src='https://placehold.co/600x450/FCECE8/B22234?text=Arishina+Shastra'"
+                             alt="South Indian Arishina Ceremony"
+                             class="w-full h-full object-cover">
+                        <div class="absolute bottom-3 left-1/2 -translate-x-1/2 bg-white/95 border border-gold-400/50 px-6 py-1.5 shadow-sm whitespace-nowrap">
+                            <span class="font-script text-2xl text-blush-500">Arishina Shastra</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cell 2 (Top-Center): Vara Puja & Edurukolu Details -->
+                <div class="p-8 border-b md:border-r border-blush-200 flex flex-col items-center justify-center text-center">
+                    <p class="text-xs font-medium text-charcoal-800">Sunday, 13 Dec. 2026</p>
+                    <p class="text-xs text-blush-400 font-medium mt-0.5">6:30 PM Onwards</p>
+
+                    <p class="text-xs font-semibold text-charcoal-900 mt-4">Vara Puja &amp; Edurukolu</p>
+                    <p class="text-xs text-charcoal-700/80 mt-0.5">Deshpande Nivas, Bhagyanagar, Koppal</p>
+
+                    <p class="text-xs text-charcoal-700 mt-4">+91 98765 43210</p>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=Bhagyanagar+Koppal+Karnataka"
+                       target="_blank" rel="noopener noreferrer"
+                       class="mt-4 text-[11px] text-blush-400 hover:text-charcoal-900 underline underline-offset-4 tracking-wide font-medium">
+                        View Map
+                    </a>
+                </div>
+
+                <!-- Cell 3 (Top-Right): Shubha Muhurtham Photo Card -->
+                <div class="p-4 border-b border-blush-200 flex flex-col justify-center">
+                    <div class="relative aspect-[4/3] overflow-hidden bg-blush-50">
+                        <img src="https://images.unsplash.com/photo-1630526720753-aa4e71acf67d?auto=format&fit=crop&w=800&q=85"
+                             onerror="this.src='https://placehold.co/600x450/FCECE8/B22234?text=Shubha+Muhurtham'"
+                             alt="South Indian Wedding Muhurtham"
+                             class="w-full h-full object-cover">
+                        <div class="absolute bottom-3 left-1/2 -translate-x-1/2 bg-white/95 border border-gold-400/50 px-6 py-1.5 shadow-sm whitespace-nowrap">
+                            <span class="font-script text-2xl text-blush-500">Shubha Muhurtham</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cell 4 (Bottom-Left): Devakarya & Arishina Details -->
+                <div class="p-8 border-b md:border-b-0 md:border-r border-blush-200 flex flex-col items-center justify-center text-center">
+                    <p class="text-xs font-medium text-charcoal-800">Sunday, 13 Dec. 2026</p>
+                    <p class="text-xs text-blush-400 font-medium mt-0.5">10:00 AM</p>
+
+                    <p class="text-xs font-semibold text-charcoal-900 mt-4">Devakarya &amp; Mangala Snana</p>
+                    <p class="text-xs text-charcoal-700/80 mt-0.5">Kinnal Road Residence, Koppal</p>
+
+                    <p class="text-xs text-charcoal-700 mt-4">+91 98765 43210</p>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=Koppal+Karnataka"
+                       target="_blank" rel="noopener noreferrer"
+                       class="mt-4 text-[11px] text-blush-400 hover:text-charcoal-900 underline underline-offset-4 tracking-wide font-medium">
+                        View Map
+                    </a>
+                </div>
+
+                <!-- Cell 5 (Bottom-Center): Vara Puja & Sangeet Photo Card -->
+                <div class="p-4 border-b md:border-b-0 md:border-r border-blush-200 flex flex-col justify-center">
+                    <div class="relative aspect-[4/3] overflow-hidden bg-blush-50">
+                        <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=800&q=85"
+                             onerror="this.src='https://placehold.co/600x450/FCECE8/B22234?text=Vara+Puja'"
+                             alt="South Indian Traditional Silk & Jewelry"
+                             class="w-full h-full object-cover">
+                        <div class="absolute bottom-3 left-1/2 -translate-x-1/2 bg-white/95 border border-gold-400/50 px-6 py-1.5 shadow-sm whitespace-nowrap">
+                            <span class="font-script text-2xl text-blush-500">Vara Puja</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cell 6 (Bottom-Right): Main Marriage Hall Address in Koppal -->
+                <div class="p-8 flex flex-col items-center justify-center text-center bg-blush-50/40">
+                    <p class="text-xs font-medium text-charcoal-800">Monday, 14 Dec. 2026</p>
+                    <p class="text-xs text-blush-400 font-semibold mt-0.5">10:30 AM (Abhijit Lagna)</p>
+
+                    <p class="text-xs font-bold text-charcoal-900 mt-4">Sri Gavisiddheshwara Kalyana Mantapa</p>
+                    <p class="text-xs text-charcoal-700/85 mt-0.5">Hospet Road, Koppal – 583231</p>
+
+                    <p class="text-xs text-charcoal-700 mt-4">+91 98765 43210</p>
+
+                    <div class="mt-4 flex items-center gap-3">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Sri+Gavisiddheshwara+Kalyana+Mantapa+Koppal+Karnataka"
+                           target="_blank" rel="noopener noreferrer"
+                           class="text-[11px] text-blush-400 hover:text-charcoal-900 underline underline-offset-4 tracking-wide font-medium">
+                            View Map
+                        </a>
+                        <span class="text-blush-200">|</span>
+                        <button onclick="copyVenueAddress()"
+                                class="text-[11px] text-charcoal-700 hover:text-blush-400 underline underline-offset-4 tracking-wide font-medium">
+                            Copy Address
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 7: CHERISHED ALBUM - SOUTH INDIAN COUPLE MOMENTS              -->
+    <!-- ===================================================================== -->
+    <section id="gallery" class="py-20 px-4 sm:px-8 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-14">
+                <p class="font-script text-3xl sm:text-4xl text-blush-400">Forever Together</p>
+                <h2 class="text-2xl sm:text-3xl font-normal tracking-[0.18em] uppercase text-charcoal-800 mt-1">
+                    Chaitra &amp; Ram — Together In Love
+                </h2>
+                <div class="w-24 h-[1.5px] bg-gold-500/60 mx-auto mt-5"></div>
+            </div>
+
+            <!-- 4-Column Staggered Editorial Masonry Grid with Crimson & Gold Couple Quote Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-start">
+                
+                <!-- Column 1: Gold-Sand Couple Quote Box + Traditional Couple Portrait -->
+                <div class="flex flex-col gap-5">
+                    <div class="bg-[#EFE4D2] p-2.5">
+                        <div class="border border-white/95 px-6 py-12 text-center flex items-center justify-center min-h-[190px]">
+                            <p class="text-xs sm:text-sm text-charcoal-800 leading-relaxed font-normal">
+                                “In every smile we share and every step we take, we find a lifetime of love in each other.”
+                            </p>
+                        </div>
+                    </div>
+                    <div class="overflow-hidden bg-blush-50 cursor-pointer group" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://images.unsplash.com/photo-1621621667797-e06afc217fb0?auto=format&fit=crop&w=700&q=85"
+                             onerror="this.src='https://placehold.co/500x400/FCECE8/B22234?text=Chaitra+%26+Ram'"
+                             alt="South Indian Traditional Couple"
+                             class="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                </div>
+
+                <!-- Column 2: Tall South Indian Couple Portrait + Bridal Silk & Jasmine -->
+                <div class="flex flex-col gap-5">
+                    <div class="overflow-hidden bg-blush-50 cursor-pointer group" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://images.unsplash.com/photo-1630526720753-aa4e71acf67d?auto=format&fit=crop&w=700&q=85"
+                             onerror="this.src='https://placehold.co/500x750/FCECE8/B22234?text=Together+Forever'"
+                             alt="South Indian Bride and Groom in Kanjeevaram Silk"
+                             class="w-full aspect-[3/4] object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="overflow-hidden bg-blush-50 cursor-pointer group" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?auto=format&fit=crop&w=700&q=85"
+                             onerror="this.src='https://placehold.co/500x500/FCECE8/B22234?text=Bridal+Grace'"
+                             alt="South Indian Bridal Temple Jewelry & Silk"
+                             class="w-full aspect-square object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                </div>
+
+                <!-- Column 3: Couple Garland Moment + Crimson-Blush Couple Quote Box + Couple Ritual -->
+                <div class="flex flex-col gap-5">
+                    <div class="overflow-hidden bg-blush-50 cursor-pointer group" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=700&q=85"
+                             onerror="this.src='https://placehold.co/500x400/FCECE8/B22234?text=Sacred+Union'"
+                             alt="Indian Wedding Couple Celebration"
+                             class="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="bg-[#F6D5D2] p-2.5">
+                        <div class="border border-white/95 px-6 py-12 text-center flex items-center justify-center min-h-[190px]">
+                            <p class="text-xs sm:text-sm text-charcoal-800 leading-relaxed font-normal">
+                                “Two hearts beating as one rhythm, bound by sacred vows, quiet understanding, and endless affection.”
+                            </p>
+                        </div>
+                    </div>
+                    <div class="overflow-hidden bg-blush-50 cursor-pointer group" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=700&q=85"
+                             onerror="this.src='https://placehold.co/500x550/FCECE8/B22234?text=Sacred+Vows'"
+                             alt="South Indian Wedding Portrait"
+                             class="w-full aspect-[4/4.5] object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                </div>
+
+                <!-- Column 4: Two South Indian Couple & Groom Portraits -->
+                <div class="flex flex-col gap-5">
+                    <div class="overflow-hidden bg-blush-50 cursor-pointer group" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=85"
+                             onerror="this.src='https://placehold.co/500x500/FCECE8/B22234?text=Groom+Portrait'"
+                             alt="South Indian Groom Portrait"
+                             class="w-full aspect-square object-cover object-top group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="overflow-hidden bg-blush-50 cursor-pointer group" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=700&q=85"
+                             onerror="this.src='https://placehold.co/500x550/FCECE8/B22234?text=Couple+Hands'"
+                             alt="Bride and Groom Holding Hands"
+                             class="w-full aspect-[4/4.5] object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 8: RELATIVES' WISHES WALL (HORIZONTAL SCROLL + ADD PHOTO)     -->
+    <!-- ===================================================================== -->
+    <section id="wishes" class="py-20 px-4 sm:px-8 bg-blush-50/70 border-t border-blush-200">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10">
+                <div>
+                    <p class="font-script text-3xl sm:text-4xl text-blush-400">Elders &amp; Loved Ones</p>
+                    <h2 class="text-2xl sm:text-3xl font-normal tracking-[0.18em] uppercase text-charcoal-800 mt-1">
+                        Relatives’ Blessings
+                    </h2>
+                </div>
+
+                <button onclick="toggleWishModal(true)"
+                        class="self-start sm:self-auto inline-flex items-center gap-2 bg-blush-400 hover:bg-blush-500 text-white text-xs font-medium uppercase tracking-[0.15em] px-6 py-3.5 shadow-sm transition-colors">
+                    <i data-lucide="camera" class="w-4 h-4"></i>
+                    <span>+ Add Your Name &amp; Photo</span>
+                </button>
+            </div>
+
+            <!-- Horizontal Scroll Controls -->
+            <div class="flex items-center justify-between mb-4">
+                <span class="text-[11px] uppercase tracking-widest text-charcoal-700/75">
+                    Scroll horizontally to view family wishes
+                </span>
+                <div class="flex items-center gap-2">
+                    <button onclick="scrollWishes(-320)" aria-label="Scroll Left"
+                            class="w-9 h-9 border border-blush-200 bg-white hover:bg-blush-100 flex items-center justify-center text-charcoal-700 transition-colors">
+                        <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                    </button>
+                    <button onclick="scrollWishes(320)" aria-label="Scroll Right"
+                            class="w-9 h-9 border border-blush-200 bg-white hover:bg-blush-100 flex items-center justify-center text-charcoal-700 transition-colors">
+                        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Horizontal Scrolling Container -->
+            <div id="wishes-carousel"
+                 class="flex gap-6 overflow-x-auto pb-4 pt-1 snap-x snap-mandatory scroll-smooth no-scrollbar">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 9: HEARTFELT WELCOME TO ALL GREETINGS + MONOGRAM FOOTER       -->
+    <!-- ===================================================================== -->
+    <section class="py-20 px-4 sm:px-8 bg-white border-t border-blush-200 text-center">
+        <div class="max-w-2xl mx-auto">
+            <p class="text-[11px] uppercase tracking-[0.25em] text-blush-400 font-semibold">
+                Atithi Devo Bhava • Hearty Suswagatham
+            </p>
+            <h2 class="font-script text-5xl sm:text-6xl text-blush-500 mt-2">
+                Welcome To All Our Dear Guests
+            </h2>
+            <p class="font-serif italic text-lg sm:text-xl text-charcoal-700/90 mt-4 leading-relaxed">
+                “With folded hands, marigold garlands, and hearts brimming with gratitude, we cordially invite all our relatives, elders, and friends to grace the wedding of Chaitra &amp; Ram in Koppal.”
+            </p>
+            <p class="text-xs uppercase tracking-[0.2em] text-gold-500 font-semibold mt-6">
+                Warmest Regards • Deshpande &amp; Kulkarni Families
+            </p>
+        </div>
+    </section>
+
+    <!-- Minimalist Crimson & Gold Monogram Footer -->
+    <footer class="py-14 px-4 sm:px-8 bg-blush-50 border-t border-blush-200 text-center">
+        <div class="max-w-4xl mx-auto flex flex-col items-center">
+            <!-- Monogram C & R with Flourishes -->
+            <div class="flex items-center gap-3">
+                <svg class="w-12 h-4 text-gold-500" viewBox="0 0 60 20" fill="none" stroke="currentColor">
+                    <path d="M58 10 C42 10, 38 3, 28 6 C20 8, 18 16, 8 12 C4 10, 2 7, 5 5" stroke-width="1.2"/>
+                </svg>
+                <span class="font-script text-4xl sm:text-5xl text-blush-400">
+                    C<span class="text-3xl mx-0.5 text-gold-500">&amp;</span>R
+                </span>
+                <svg class="w-12 h-4 text-gold-500 scale-x-[-1]" viewBox="0 0 60 20" fill="none" stroke="currentColor">
+                    <path d="M58 10 C42 10, 38 3, 28 6 C20 8, 18 16, 8 12 C4 10, 2 7, 5 5" stroke-width="1.2"/>
+                </svg>
+            </div>
+
+            <!-- Footer Navigation Links -->
+            <div class="mt-6 flex flex-wrap items-center justify-center gap-6 sm:gap-8 text-xs text-charcoal-700 tracking-wider">
+                <a href="#home" class="hover:text-blush-400 transition-colors">Invite</a>
+                <a href="#story" class="hover:text-blush-400 transition-colors">Journey</a>
+                <a href="#venue" class="hover:text-blush-400 transition-colors">Rituals</a>
+                <a href="#gallery" class="hover:text-blush-400 transition-colors">Albums</a>
+                <a href="#rsvp" class="hover:text-blush-400 transition-colors">RSVP</a>
+                <a href="#wishes" class="hover:text-blush-400 transition-colors">Blessings</a>
+            </div>
+
+            <div class="w-full h-[1px] bg-blush-200 my-8"></div>
+
+            <p class="text-[11px] text-charcoal-700/75 tracking-wide">
+                © 2026 | Chaitra &amp; Ram • South Indian Shubha Vivaha Invitation • Koppal
+            </p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal for Captured Moments Gallery -->
+    <div id="lightbox-modal" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4 cursor-zoom-out">
+        <img id="lightbox-img" src="" alt="Full View" class="max-w-full max-h-[88vh] object-contain border-4 border-white shadow-2xl">
+    </div>
+
+    <!-- Floating WhatsApp Quick Button (Bottom Right, Like Reference Screenshots) -->
+    <a href="https://wa.me/?text=Namaste!%20Warm%20wishes%20to%20Chaitra%20%26%20Ram!"
+       target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+       class="fixed bottom-5 right-5 z-40 w-12 h-12 rounded-full bg-[#25D366] hover:scale-105 text-white shadow-lg flex items-center justify-center transition-transform">
+        <i data-lucide="message-circle" class="w-6 h-6 fill-white"></i>
+    </a>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL 1: ADD RELATIVE NAME, PHOTO & WISH                              -->
+    <!-- ===================================================================== -->
+    <div id="wish-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 backdrop-blur-xs p-4">
+        <div class="bg-white border border-blush-200 max-w-md w-full p-6 sm:p-8 shadow-2xl relative">
+            <button onclick="toggleWishModal(false)" aria-label="Close"
+                    class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center text-charcoal-700 hover:text-blush-500">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="text-center mb-6">
+                <p class="font-script text-3xl text-blush-400">Bless The Couple</p>
+                <h3 class="text-sm uppercase tracking-[0.2em] text-charcoal-800 font-medium">Add Your Name &amp; Photo</h3>
+            </div>
+
+            <form id="wish-form" onsubmit="handleAddWish(event)" class="space-y-4">
+                <div class="flex flex-col items-center">
+                    <label for="relative-photo" class="cursor-pointer">
+                        <div class="w-24 h-24 rounded-full border border-dashed border-blush-400 bg-blush-50 flex flex-col items-center justify-center overflow-hidden">
+                            <img id="photo-preview-img" src="" alt="Preview" class="hidden w-full h-full object-cover">
+                            <div id="photo-placeholder" class="flex flex-col items-center text-blush-500">
+                                <i data-lucide="camera" class="w-5 h-5 mb-1"></i>
+                                <span class="text-[10px] uppercase tracking-wider">Add Photo</span>
+                            </div>
+                        </div>
+                    </label>
+                    <input type="file" id="relative-photo" accept="image/*" class="hidden" onchange="previewUploadedPhoto(event)">
+                </div>
+
+                <div>
+                    <label class="block text-[11px] uppercase tracking-wider text-charcoal-700 mb-1">Your Name *</label>
+                    <input type="text" id="relative-name" required placeholder="e.g., Ramesh & Suma Aunty"
+                           class="w-full px-3.5 py-2.5 border border-blush-200 focus:outline-none focus:border-blush-400 text-sm">
+                </div>
+
+                <div>
+                    <label class="block text-[11px] uppercase tracking-wider text-charcoal-700 mb-1">Relation</label>
+                    <input type="text" id="relative-relation" placeholder="e.g., Uncle & Family, Cousin, Friend"
+                           class="w-full px-3.5 py-2.5 border border-blush-200 focus:outline-none focus:border-blush-400 text-sm">
+                </div>
+
+                <div>
+                    <label class="block text-[11px] uppercase tracking-wider text-charcoal-700 mb-1">Your Blessing *</label>
+                    <textarea id="relative-message" rows="3" required placeholder="Wishing Chaitra and Ram a lifetime of love and happiness!"
+                              class="w-full px-3.5 py-2.5 border border-blush-200 focus:outline-none focus:border-blush-400 text-sm"></textarea>
+                </div>
+
+                <button type="submit"
+                        class="w-full bg-blush-400 hover:bg-blush-500 text-white text-xs uppercase tracking-[0.2em] font-medium py-3.5 transition-colors">
+                    Post Blessing
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL 2: COUPLE PHOTO CUSTOMIZER (REPLACE DEMO PHOTOS WITH YOUR OWN)  -->
+    <!-- ===================================================================== -->
+    <div id="customizer-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 backdrop-blur-xs p-4">
+        <div class="bg-white border border-blush-200 max-w-md w-full p-6 sm:p-8 shadow-2xl relative">
+            <button onclick="closePhotoCustomizer()" aria-label="Close"
+                    class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center text-charcoal-700 hover:text-blush-500">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="text-center mb-5">
+                <p class="font-script text-3xl text-blush-400">Personalize Photos</p>
+                <h3 class="text-xs uppercase tracking-[0.2em] text-charcoal-800">Upload Your Own Couple Photos</h3>
+                <p class="text-xs text-charcoal-700/75 mt-2">
+                    Select photos from your device to instantly preview how your own pictures look inside the watercolor frames.
+                </p>
+            </div>
+
+            <div class="space-y-3 text-xs">
+                <label class="flex items-center justify-between p-3 border border-blush-200 hover:bg-blush-50 cursor-pointer">
+                    <span>1. Main Hero Couple Photo</span>
+                    <span class="text-blush-500 font-medium underline">Choose File</span>
+                    <input type="file" accept="image/*" class="hidden" onchange="replacePagePhoto(event, 'hero')">
+                </label>
+
+                <label class="flex items-center justify-between p-3 border border-blush-200 hover:bg-blush-50 cursor-pointer">
+                    <span>2. Bride Portrait (Chaitra)</span>
+                    <span class="text-blush-500 font-medium underline">Choose File</span>
+                    <input type="file" accept="image/*" class="hidden" onchange="replacePagePhoto(event, 'bride-portrait-img')">
+                </label>
+
+                <label class="flex items-center justify-between p-3 border border-blush-200 hover:bg-blush-50 cursor-pointer">
+                    <span>3. Groom Portrait (Ram)</span>
+                    <span class="text-blush-500 font-medium underline">Choose File</span>
+                    <input type="file" accept="image/*" class="hidden" onchange="replacePagePhoto(event, 'groom-portrait-img')">
+                </label>
+
+                <label class="flex items-center justify-between p-3 border border-blush-200 hover:bg-blush-50 cursor-pointer">
+                    <span>4. Full-Width Couple Feature Photo</span>
+                    <span class="text-blush-500 font-medium underline">Choose File</span>
+                    <input type="file" accept="image/*" class="hidden" onchange="replacePagePhoto(event, 'feature-couple-img')">
+                </label>
+            </div>
+
+            <button onclick="closePhotoCustomizer()"
+                    class="mt-6 w-full bg-charcoal-800 hover:bg-charcoal-900 text-white text-xs uppercase tracking-[0.2em] py-3 transition-colors">
+                Done
+            </button>
+        </div>
+    </div>
+
+    <!-- Custom Toast Message -->
+    <div id="toast-box" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 translate-y-4">
+        <div class="bg-charcoal-900 text-white px-5 py-2.5 text-xs tracking-wider shadow-lg">
+            <span id="toast-text">Updated</span>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT LOGIC                                                      -->
+    <!-- ===================================================================== -->
+    <script>
+        lucide.createIcons();
+
+        // 1. Authentic South Indian Wedding Couple Hero Slider Photos
+        const heroSlides = [
+            "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?auto=format&fit=crop&w=1400&q=85",
+            "https://images.unsplash.com/photo-1630526720753-aa4e71acf67d?auto=format&fit=crop&w=1400&q=85",
+            "https://images.unsplash.com/photo-1621621667797-e06afc217fb0?auto=format&fit=crop&w=1400&q=85",
+            "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=1400&q=85"
+        ];
+        let currentSlide = 0;
+        let slideInterval = null;
+
+        function setHeroSlide(index) {
+            currentSlide = index;
+            const img = document.getElementById('hero-couple-img');
+            if (!img) return;
+            img.style.opacity = '0.35';
+            setTimeout(() => {
+                img.src = heroSlides[currentSlide];
+                img.style.opacity = '1';
+            }, 220);
+
+            document.querySelectorAll('.hero-dot').forEach((dot, i) => {
+                if (i === currentSlide) {
+                    dot.classList.remove('bg-blush-200');
+                    dot.classList.add('bg-blush-400');
+                } else {
+                    dot.classList.remove('bg-blush-400');
+                    dot.classList.add('bg-blush-200');
+                }
+            });
+        }
+
+        function startHeroAutoplay() {
+            if (slideInterval) clearInterval(slideInterval);
+            slideInterval = setInterval(() => {
+                setHeroSlide((currentSlide + 1) % heroSlides.length);
+            }, 4800);
+        }
+
+        // 2. Live Wedding Countdown Timer (Dec 14, 2026 at 10:30 AM)
+        const weddingDate = new Date('2026-12-14T10:30:00').getTime();
+
+        function updateCountdown() {
+            const now = Date.now();
+            const diff = Math.max(0, weddingDate - now);
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const mins = Math.floor((diff / 1000 / 60) % 60);
+            const secs = Math.floor((diff / 1000) % 60);
+
+            const dEl = document.getElementById('cd-days');
+            const hEl = document.getElementById('cd-hours');
+            const mEl = document.getElementById('cd-mins');
+            const sEl = document.getElementById('cd-secs');
+
+            if (dEl) dEl.textContent = String(days).padStart(2, '0');
+            if (hEl) hEl.textContent = String(hours).padStart(2, '0');
+            if (mEl) mEl.textContent = String(mins).padStart(2, '0');
+            if (sEl) sEl.textContent = String(secs).padStart(2, '0');
+        }
+
+        // 3. Relatives' Wishes Wall State & Persistence
+        const defaultWishes = [
+            {
+                name: "Sri Venkatesh & Shanthala",
+                relation: "Uncle & Aunt (Koppal)",
+                message: "May Lord Gavisiddheshwara shower abundant health, prosperity, and eternal togetherness upon Chaitra and Ram.",
+                photo: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=80"
+            },
+            {
+                name: "Dr. Karthik & Ananya",
+                relation: "Brother & Sister-in-Law",
+                message: "From childhood memories to this sacred new chapter—wishing you both a lifetime filled with laughter and devotion!",
+                photo: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80"
+            },
+            {
+                name: "Smt. Savitri Kulkarni",
+                relation: "Grandmother",
+                message: "Nanna aashirvada sada nimma jothe irali. May your home always echo with peace, warmth, and joy.",
+                photo: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=300&q=80"
+            },
+            {
+                name: "Prashanth & Priya",
+                relation: "Cousins (Bengaluru)",
+                message: "Counting down the days to celebrate in Koppal! Wishing the sweetest couple a magical wedding.",
+                photo: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80"
+            }
+        ];
+
+        let wishesList = [];
+        try {
+            const saved = localStorage.getItem('chaitra_ram_wishes_v1');
+            wishesList = saved ? JSON.parse(saved) : [...defaultWishes];
+        } catch (e) {
+            wishesList = [...defaultWishes];
+        }
+
+        let uploadedRelativePhoto = "";
+
+        function escapeHTML(str) {
+            return String(str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        function renderWishes() {
+            const container = document.getElementById('wishes-carousel');
+            if (!container) return;
+            container.innerHTML = '';
+
+            wishesList.forEach((wish) => {
+                const card = document.createElement('div');
+                card.className = "snap-center shrink-0 w-[280px] sm:w-[320px] bg-white border border-blush-200 p-6 shadow-sm flex flex-col justify-between";
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center gap-3.5 mb-4">
+                            <img src="${wish.photo}" alt="${escapeHTML(wish.name)}"
+                                 onerror="this.src='https://placehold.co/200x200/FCECE8/B22234?text=Guest'"
+                                 class="w-14 h-14 rounded-full object-cover border-2 border-gold-400/60 shrink-0">
+                            <div>
+                                <h4 class="font-serif text-lg font-semibold text-charcoal-900 leading-tight">
+                                    ${escapeHTML(wish.name)}
+                                </h4>
+                                <span class="text-[11px] uppercase tracking-wider text-blush-400 font-medium">
+                                    ${escapeHTML(wish.relation || 'Loved One')}
+                                </span>
+                            </div>
+                        </div>
+                        <p class="font-serif italic text-base text-charcoal-700 leading-relaxed">
+                            “${escapeHTML(wish.message)}”
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-blush-100 flex items-center justify-between text-[11px] text-charcoal-700/65">
+                        <span>Blessings for Chaitra &amp; Ram</span>
+                        <span class="text-blush-400">♥</span>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function scrollWishes(amount) {
+            const carousel = document.getElementById('wishes-carousel');
+            if (carousel) {
+                carousel.scrollBy({ left: amount, behavior: 'smooth' });
+            }
+        }
+
+        function toggleWishModal(show) {
+            const modal = document.getElementById('wish-modal');
+            if (!modal) return;
+            if (show) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            } else {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        function previewUploadedPhoto(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                uploadedRelativePhoto = e.target.result;
+                const previewImg = document.getElementById('photo-preview-img');
+                const placeholder = document.getElementById('photo-placeholder');
+                if (previewImg && placeholder) {
+                    previewImg.src = uploadedRelativePhoto;
+                    previewImg.classList.remove('hidden');
+                    placeholder.classList.add('hidden');
+                }
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function handleAddWish(event) {
+            event.preventDefault();
+            const name = document.getElementById('relative-name').value.trim();
+            const relation = document.getElementById('relative-relation').value.trim();
+            const message = document.getElementById('relative-message').value.trim();
+            if (!name || !message) return;
+
+            const fallbackAvatar = `https://placehold.co/200x200/FCECE8/B22234?text=${encodeURIComponent(name.slice(0, 10))}`;
+            wishesList.unshift({
+                name,
+                relation: relation || "Family & Friends",
+                message,
+                photo: uploadedRelativePhoto || fallbackAvatar
+            });
+
+            try {
+                localStorage.setItem('chaitra_ram_wishes_v1', JSON.stringify(wishesList));
+            } catch (err) {
+                // Ignore storage quota warnings on large images
+            }
+
+            renderWishes();
+            document.getElementById('wish-form').reset();
+            uploadedRelativePhoto = "";
+            const previewImg = document.getElementById('photo-preview-img');
+            const placeholder = document.getElementById('photo-placeholder');
+            if (previewImg && placeholder) {
+                previewImg.src = "";
+                previewImg.classList.add('hidden');
+                placeholder.classList.remove('hidden');
+            }
+
+            toggleWishModal(false);
+            showToast("Thank you! Your blessing has been added.");
+        }
+
+        // 4. Couple Photo Customizer Handlers
+        function openPhotoCustomizer() {
+            const modal = document.getElementById('customizer-modal');
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+
+        function closePhotoCustomizer() {
+            const modal = document.getElementById('customizer-modal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        function replacePagePhoto(event, targetId) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                const dataUrl = e.target.result;
+                if (targetId === 'hero') {
+                    heroSlides[0] = dataUrl;
+                    setHeroSlide(0);
+                } else {
+                    const el = document.getElementById(targetId);
+                    if (el) el.src = dataUrl;
+                }
+                showToast("Photo updated!");
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // 5. Gallery Lightbox & Venue Copy Helpers
+        function openLightbox(src) {
+            const modal = document.getElementById('lightbox-modal');
+            const img = document.getElementById('lightbox-img');
+            if (modal && img) {
+                img.src = src;
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightbox-modal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        function copyVenueAddress() {
+            const address = "Sri Gavisiddheshwara Kalyana Mantapa, Hospet Road, Koppal - 583231, Karnataka";
+            const tempInput = document.createElement('textarea');
+            tempInput.value = address;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast("Koppal venue address copied!");
+        }
+
+        function showToast(msg) {
+            const box = document.getElementById('toast-box');
+            const text = document.getElementById('toast-text');
+            if (!box || !text) return;
+            text.textContent = msg;
+            box.classList.remove('opacity-0', 'translate-y-4');
+            setTimeout(() => {
+                box.classList.add('opacity-0', 'translate-y-4');
+            }, 3000);
+        }
+
+        // Initialize on Window Load
+        window.onload = function () {
+            renderWishes();
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+            startHeroAutoplay();
+            lucide.createIcons();
+        };
+    </script>
+</body>
+</html>
